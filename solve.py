@@ -119,6 +119,6 @@ objective = sum(COST[j][assignment[j]] for j in JOBS)
 output = {
     "assignment": assignment,
     "objective": objective,
-    "model_url": "https://raw.githubusercontent.com/24f3003274-RISHABH/<YOUR_REPO_NAME>/main/solve.py",
+    "model_url": "https://raw.githubusercontent.com/24f3003274-RISHABH/formaliser-gauntlet/main/solve.py",
 }
 print(json.dumps(output, indent=2))
